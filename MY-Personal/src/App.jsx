@@ -51,6 +51,7 @@ const translations = {
     dedicationCount: '20 words, all for you',
     dedicationBack: 'Back to our love note',
     proposalScene: 'A boy kneels and offers a ring to his beloved',
+    imageCaption: 'One little moment, forever in my heart',
   },
   kn: {
     wordmark: 'ಪ್ರೀತಿಯಿಂದ',
@@ -101,6 +102,7 @@ const translations = {
     dedicationCount: 'ನಿನಗಾಗಿ 20 ಪದಗಳು',
     dedicationBack: 'ನಮ್ಮ ಪ್ರೇಮಪತ್ರಕ್ಕೆ ಹಿಂತಿರುಗಿ',
     proposalScene: 'ಒಬ್ಬ ಯುವಕ ಮೊಣಕಾಲೂರಿ ತನ್ನ ಪ್ರೀತಿಗೆ ಉಂಗುರ ನೀಡುತ್ತಿದ್ದಾನೆ',
+    imageCaption: 'ನನ್ನ ಹೃದಯದೊಳಗಿನ ಅಮರ ಕ್ಷಣ',
   },
 }
 
@@ -436,6 +438,11 @@ function App() {
               <span className="scene-heart-float" aria-hidden="true">♥</span>
             </div>
 
+            <p className="proposal-image-caption">
+              <span aria-hidden="true">✦</span>
+              {content.imageCaption}
+              <span aria-hidden="true">✦</span>
+            </p>
             <p className="dear-line">{content.dear}</p>
             <h1>
               {content.titleStart}
