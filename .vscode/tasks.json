@@ -1,0 +1,18 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Temporary love proposal build check",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				".\\MY-Personal",
+				"run",
+				"build"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
